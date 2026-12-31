@@ -1,0 +1,21 @@
+{
+  "name": "rocksense",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reads the rock layers in a borewell and helps a farmer decide when to stop drilling.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "node serve.js"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "^1.0.0",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/anek-telugu": "^6.0.0",
+    "pptxgenjs": "^4.0.1",
+    "puppeteer-core": "^26.3.0",
+    "sharp": "^0.35.6"
+  }
+}

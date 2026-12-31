@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+.env*
+# large public downloads; research/fetch_bc.py and research/fetch_maine.py get them again
+research/data/
+documents/report.html
+# the applicant's own notes for the entry form
+submission/

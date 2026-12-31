@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.gz binary
+*.pptx binary
+*.pdf binary
+*.woff2 binary
+*.jpg binary
+*.png binary
+app/vendor/** -text

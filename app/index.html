@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self' data: blob:; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="theme-color" content="#143A3D" />
+    <meta
+      name="description"
+      content="Reads the rock layers in a borewell and helps a farmer decide when to stop drilling."
+    />
+    <title>RockSense</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="vendor/font/font.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="bar">
+        <p class="name" id="name"></p>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="en">English</button
+          ><button type="button" data-lang="te">Telugu</button>
+        </div>
+      </div>
+      <nav id="tabs" aria-label="Sections"></nav>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer id="foot"></footer>
+    <div id="tip" role="status" hidden></div>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

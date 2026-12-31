@@ -1,0 +1,9 @@
+{
+ "lengthWells": 46246,
+ "within20ft": 0.985,
+ "billLongerThanLayersBy20": 0.0078,
+ "casingWells": 16760,
+ "casingPastRockMedian": 10.0,
+ "casingPastRock90": 296.0,
+ "casingPastRock95": 412.0499999999993
+}

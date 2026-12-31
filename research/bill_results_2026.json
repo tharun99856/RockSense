@@ -1,0 +1,30 @@
+{
+ "set": "2026",
+ "bills": 200,
+ "firstReadingDepthRight": 145,
+ "accepted": 111,
+ "acceptedOnSecond": 6,
+ "acceptedDepthRight": 111,
+ "leftOut": 89,
+ "leftOutDepthWasWrong": 52,
+ "oneSuggestion": 6,
+ "suggestionRight": 2,
+ "byStyle": {
+  "print": {
+   "bills": 62,
+   "firstReadingDepthRight": 61,
+   "accepted": 59
+  },
+  "ink": {
+   "bills": 81,
+   "firstReadingDepthRight": 31,
+   "accepted": 2
+  },
+  "script": {
+   "bills": 57,
+   "firstReadingDepthRight": 53,
+   "accepted": 50
+  }
+ },
+ "wrongAccepted": []
+}
